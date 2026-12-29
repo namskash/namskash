@@ -7,7 +7,6 @@
 ### 👨‍💻 About Me
 
 - I'm an **AI-first Full-Stack Developer**.
-- Learning is my favourite hobby :)
 - Passionate about crafting clean, principle-driven backend + user-friendly, aesthetic frontend!
 - **AI-augmented engineering**: I love building tools and workflows that make software development faster and more reliable.
 - **AI Tools & Interests**: Agent Harnesses, RAG, VoiceAI, LLMs and AI-assisted development in general.
