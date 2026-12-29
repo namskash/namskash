@@ -7,12 +7,12 @@
 ### 👨‍💻 About Me
 
 - I'm an **AI-first Full-Stack Developer**.
-- Passionate about crafting clean, principle-driven backend + user-friendly, aesthetic frontend!
-- **AI-augmented engineering**: I love building tools and workflows that make software development faster and more reliable.
-- **AI Tools & Interests**: Agent Harnesses, RAG, VoiceAI, LLMs and AI-assisted development in general.
+- Co-built(/building) G2's AskAI Agent & robust MCP Tooling.
+- **AI Tools & Interests**: Agent Harnesses, RAG, VoiceAI, LLMs, Evals and anything else in the Agentic AI stack that I've forgotten to add ;)
+- Passionate about system design, databases, backend, distrubuted systems, optimisations, frontend design & development.
 - Oh! Also, I've published an _[Android App](https://play.google.com/store/apps/details?id=com.my.spendsense)_ on the Play Store after individually designing, architecting & developing it for ~2 years! [240+ downloads](https://play.google.com/store/apps/details?id=com.my.spendsense)
 
-"_I use vim btw. Also, I daily-drive EndeavourOS & it's awesome!_" 🐧⌨️
+"_I use vim btw. Also, I daily-drive EndeavourOS_" 🐧⌨️
 
 ### 💡 What I’m Working On
 
